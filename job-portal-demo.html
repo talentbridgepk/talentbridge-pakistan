@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="TalentBridge Pakistan — jobs with verified skills. Candidates prove skills through testing; companies hire with confidence.">
+<link rel="icon" href="data:,">
+<title>TalentBridge Pakistan — Jobs with Verified Skills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{
+  --bg:#f6f8fb;--card:#fff;--text:#12233a;--muted:#5c6b7f;--line:#e2e8f2;--soft:#eef3f9;
+  --navy:#0a2540;--navy2:#103a63;--blue:#1463c3;--blue-d:#0e4d99;--teal:#0a9d76;--teal-bg:#e5f6f0;
+  --amber:#9a6a00;--amber-bg:#fdf3d7;--input:#fff;--shadow:0 10px 30px rgba(10,37,64,.08);--shadow-sm:0 2px 10px rgba(10,37,64,.06)
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d141d;--card:#16202d;--text:#edf2f8;--muted:#a5b3c4;--line:#283647;--soft:#1c2a3a;--navy:#081a2e;--navy2:#0e2c4c;--blue:#4b93e0;--blue-d:#2f74c4;--teal:#3ecfa5;--teal-bg:#123128;--amber:#eac26a;--amber-bg:#38301c;--input:#111b27;--shadow:0 10px 30px rgba(0,0,0,.35);--shadow-sm:0 2px 10px rgba(0,0,0,.3)}
+}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:15.5px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer;min-height:42px}
+input,select,textarea{min-height:46px;padding:10px 13px;border:1.5px solid var(--line);border-radius:10px;background:var(--input);color:var(--text);width:100%;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(20,99,195,.16)}
+textarea{min-height:92px;resize:vertical}
+label{display:block;font-weight:700;font-size:13px;margin:14px 0 5px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid rgba(20,99,195,.45);outline-offset:2px}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.topbar{display:flex;align-items:center;gap:18px;padding:13px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:11px;color:var(--text);text-decoration:none}
+.logo:hover{text-decoration:none}
+.logo-mark{width:42px;height:42px;border-radius:11px;background:linear-gradient(135deg,var(--navy2),var(--blue));display:flex;align-items:center;justify-content:center;flex:0 0 auto;box-shadow:0 6px 16px rgba(20,99,195,.3)}
+.logo-name{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.logo-name span{color:var(--teal)}
+.logo-sub{font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+nav.main{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto;align-items:center}
+nav.main button{background:none;border:0;color:var(--muted);padding:9px 12px;border-radius:9px;font-size:14.5px;font-weight:600;transition:background .15s,color .15s}
+nav.main button:hover{color:var(--text);background:var(--soft)}
+nav.main button.active{color:var(--blue);background:var(--soft)}
+nav.main button.cta{background:var(--blue);color:#fff;padding:9px 18px;border-radius:999px;margin-left:8px;box-shadow:0 6px 16px rgba(20,99,195,.28)}
+nav.main button.cta:hover{background:var(--blue-d)}
+nav.main button.cta.active{background:var(--blue-d);color:#fff}
+#burger{display:none;background:var(--soft);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:6px 14px;margin-left:auto;font-size:19px;line-height:1}
+#userChip{font-size:13.5px;color:var(--teal);font-weight:800}
+#userChip:empty{display:none}
+
+main{padding:0 0 56px}
+.view{display:none}.view.on{display:block}
+.view.pad{padding-top:34px}
+h1{font-size:32px;margin:0 0 8px;line-height:1.18;letter-spacing:-.025em;font-weight:800}
+h2{font-size:24px;margin:0 0 6px;letter-spacing:-.02em;font-weight:800}
+h3{font-size:16.5px;margin:0 0 5px;font-weight:700;letter-spacing:-.01em}
+.muted{color:var(--muted)}.small{font-size:13.5px}
+.section{margin-top:46px}
+.section-head{max-width:640px;margin-bottom:20px}
+.section-head p{margin:0;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:14px 0;box-shadow:var(--shadow-sm)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.btn{background:var(--blue);color:#fff;border:1.5px solid var(--blue);border-radius:11px;padding:10px 20px;font-weight:700;transition:background .15s,transform .15s;box-shadow:0 6px 16px rgba(20,99,195,.22)}
+.btn:hover{background:var(--blue-d)}
+.btn.plain{background:var(--card);color:var(--blue);box-shadow:none}
+.btn.plain:hover{background:var(--soft)}
+.btn.green{background:var(--teal);border-color:var(--teal);box-shadow:0 6px 16px rgba(10,157,118,.25)}
+.btn.green:hover{filter:brightness(.94)}
+.btn:disabled{opacity:.55;cursor:default;box-shadow:none}
+.badge{display:inline-flex;align-items:center;gap:4px;background:var(--soft);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+.badge.verified{background:var(--teal-bg);color:var(--teal);border-color:transparent;font-weight:800}
+.badge.warn{background:var(--amber-bg);color:var(--amber);border-color:transparent;font-weight:700}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(130deg,#081f38 0%,#0e3a66 58%,#1463c3 130%);color:#fff;margin:0 calc(50% - 50vw);padding:58px calc(50vw - 50%) 64px}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;border:1.5px solid rgba(255,255,255,.13)}
+.hero::before{width:460px;height:460px;right:-130px;top:-220px}
+.hero::after{width:300px;height:300px;right:60px;top:-120px;border-color:rgba(62,207,165,.25)}
+.hero-inner{position:relative;z-index:1;max-width:800px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 14px;font-size:12.5px;font-weight:700;letter-spacing:.03em}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:#3ecfa5;display:inline-block}
+.hero h1{font-size:46px;margin:20px 0 14px;max-width:680px}
+.hero h1 .hl{color:#5ee0ba}
+.hero p.lead{font-size:17.5px;color:#c9daec;margin:0;max-width:620px}
+.searchcard{background:#fff;border-radius:16px;padding:10px;margin-top:30px;box-shadow:0 22px 48px rgba(3,18,36,.35)}
+.searchrow{display:flex;gap:9px;flex-wrap:wrap}
+.searchrow input{flex:2 1 220px;border-color:transparent;background:#f3f6fa;color:#12233a;min-height:52px;font-size:15.5px}
+.searchrow select{flex:1 1 160px;width:auto;border-color:transparent;background:#f3f6fa;color:#12233a;min-height:52px}
+.searchrow button{flex:0 0 auto;min-height:52px;padding:10px 28px;border-radius:11px;font-size:15.5px}
+.hero-tags{margin-top:16px;font-size:13.5px;color:#a9c2da;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.hero-tags button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#e6eff8;border-radius:999px;padding:4px 14px;min-height:32px;font-size:13px;font-weight:600}
+.hero-tags button:hover{background:rgba(255,255,255,.2)}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px;max-width:640px}
+.stat{flex:1;min-width:140px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px 18px}
+.stat b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.02em}
+.stat span{font-size:13px;color:#b9cee4;font-weight:600}
+.hero-note{font-size:12.5px;color:#8fa9c4;margin-top:12px}
+
+/* Companies strip */
+.companies{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.companies .lbl{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.company-chip{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 7px;font-weight:700;font-size:14px;box-shadow:var(--shadow-sm)}
+.mini-avatar{width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--blue);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow-sm)}
+.step .icon{width:48px;height:48px;border-radius:13px;background:var(--soft);display:flex;align-items:center;justify-content:center;margin-bottom:15px}
+.step p{margin:0 0 16px}
+.step .num{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--teal);text-transform:uppercase}
+
+/* Trust / verification */
+.trust{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.trust-copy{padding:32px}
+.trust-copy p{color:var(--muted);margin:0 0 18px}
+.trust-list{background:linear-gradient(160deg,#0a2c4f,#0e4d99);color:#fff;padding:32px}
+.trust-item{display:flex;gap:15px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.trust-item:last-child{border-bottom:0;padding-bottom:2px}
+.trust-item:first-child{padding-top:2px}
+.trust-item .n{width:34px;height:34px;border-radius:50%;background:rgba(94,224,186,.18);border:1.5px solid #5ee0ba;color:#5ee0ba;font-weight:800;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.trust-item h3{color:#fff;margin-bottom:2px}
+.trust-item p{margin:0;color:#bfd3e8;font-size:14px}
+
+/* Jobs */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:var(--shadow-sm)}
+.filters input{flex:2 1 190px}.filters select{flex:1 1 140px;width:auto}
+.job-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:13px 0;box-shadow:var(--shadow-sm);transition:border-color .15s,box-shadow .15s}
+.job-card:hover{border-color:#bcd2ec;box-shadow:var(--shadow)}
+.job{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.job-main{display:flex;gap:15px;align-items:flex-start;min-width:0}
+.job-avatar{width:50px;height:50px;border-radius:13px;background:linear-gradient(135deg,var(--soft),#dbe8f6);color:var(--blue-d);font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.job .salary{font-weight:800;color:var(--teal);white-space:nowrap;font-size:15.5px}
+.job .salary small{display:block;color:var(--muted);font-weight:600;font-size:12px;text-align:right}
+.job-side{text-align:right;flex:0 0 auto}
+.meta-line{color:var(--muted);font-size:14px;font-weight:600}
+
+/* Forms / dashboard */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.preview{border:1px solid var(--line);background:var(--card);padding:26px;border-radius:14px;min-height:320px;box-shadow:var(--shadow-sm)}
+.preview h3{font-size:22px;margin-bottom:2px}
+.preview hr{border:0;border-top:2.5px solid var(--blue);margin:14px 0}
+.bar{height:10px;background:var(--soft);border-radius:999px;overflow:hidden;margin:5px 0 14px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--teal));border-radius:999px}
+.q{border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0;background:var(--card);box-shadow:var(--shadow-sm)}
+.q p{margin:0 0 10px;font-weight:700}
+.q label{font-weight:500;display:flex;gap:10px;align-items:center;margin:5px 0;padding:10px 12px;cursor:pointer;border:1.5px solid var(--line);border-radius:10px;transition:border-color .15s,background .15s}
+.q label:hover{border-color:#bcd2ec;background:var(--soft)}
+.q input[type=radio]{width:18px;height:18px;min-height:0;flex:0 0 auto;accent-color:var(--blue)}
+.result{border:1.5px solid var(--teal);background:var(--teal-bg);border-radius:14px;padding:20px;margin:16px 0;display:none}
+.result.on{display:block}
+.tabs{display:inline-flex;gap:4px;margin:16px 0;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:4px;flex-wrap:wrap}
+.tabs button{border:0;background:transparent;color:var(--muted);border-radius:9px;padding:8px 20px;font-weight:700}
+.tabs button.active{background:var(--card);color:var(--blue);box-shadow:var(--shadow-sm)}
+.cand{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--navy2),var(--blue));color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.rowflex{display:flex;gap:14px;align-items:flex-start}
+.score-pill{background:var(--soft);border-radius:11px;padding:8px 14px;text-align:center}
+.score-pill b{display:block;font-size:18px;color:var(--blue);line-height:1.15}
+.score-pill span{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.dash-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
+.dash-stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow-sm)}
+.dash-stat b{display:block;font-size:28px;color:var(--blue);line-height:1.15}
+.dash-stat span{font-size:13px;color:var(--muted);font-weight:600}
+#toast{display:none;background:var(--navy);color:#fff;border-radius:12px;padding:14px 18px;margin:18px 0 0;font-weight:600;box-shadow:var(--shadow)}
+#toast.on{display:block}
+.cta-banner{background:linear-gradient(125deg,#081f38,#0e4d99);color:#fff;border-radius:18px;padding:34px;display:flex;justify-content:space-between;gap:22px;align-items:center;flex-wrap:wrap;box-shadow:var(--shadow)}
+.cta-banner h2{color:#fff}.cta-banner p{color:#c9daec;margin:4px 0 0;max-width:560px}
+.cta-banner .btn{background:#fff;color:var(--navy);border-color:#fff;box-shadow:none}
+.auth-card{max-width:470px;margin:0 auto}
+ul.plain{margin:8px 0;padding-left:20px}ul.plain li{margin:7px 0}
+
+/* Footer */
+footer{background:var(--navy);color:#c9daec;margin-top:64px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px;padding:48px 0 34px}
+footer .logo-name{color:#fff}footer .logo-sub{color:#8fa9c4}
+footer p{font-size:14px;margin:14px 0 0;max-width:300px}
+footer h4{color:#fff;font-size:13px;letter-spacing:.07em;text-transform:uppercase;margin:4px 0 14px}
+footer .flinks{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+footer button{background:none;border:0;color:#c9daec;padding:5px 0;font-size:14.5px;font-weight:500;min-height:34px;text-align:left}
+footer button:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0 26px;font-size:13px;color:#8fa9c4;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+@media (max-width:820px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .trust{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  #burger{display:block}
+  nav.main{display:none;width:100%;flex-direction:column;align-items:stretch;margin:8px 0 4px}
+  nav.main.open{display:flex}
+  nav.main button{text-align:left;padding:12px 12px}
+  nav.main button.cta{margin:6px 0 0;text-align:center}
+  .grid2,.grid3,.steps,.cols,.dash-stats{grid-template-columns:1fr}
+  .job{flex-direction:column}
+  .job-side{text-align:left}.job .salary small{text-align:left}
+  h1{font-size:26px}
+  .hero{padding-top:40px;padding-bottom:46px}
+  .hero h1{font-size:33px}
+  .hero p.lead{font-size:16px}
+  .searchrow button{width:100%}
+  .cta-banner{padding:26px}
+  .trust-copy,.trust-list{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topbar">
+    <a class="logo" href="#" onclick="show('home');return false" aria-label="TalentBridge Pakistan home">
+      <span class="logo-mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 17c3.5-6 14.5-6 18 0" stroke="#5ee0ba" stroke-width="2.4" stroke-linecap="round"/><path d="M6 17v-3.2M12 17v-4.6M18 17v-3.2" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M3 20.5h18" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+      <span><span class="logo-name">Talent<span>Bridge</span> Pakistan</span><br><span class="logo-sub">Verified Skills &middot; Real Jobs</span></span>
+    </a>
+    <button id="burger" aria-label="Open menu" onclick="document.getElementById('mainNav').classList.toggle('open')">&#9776;</button>
+    <nav class="main" id="mainNav">
+      <button data-nav="home" class="active" onclick="show('home')">Home</button>
+      <button data-nav="jobs" onclick="show('jobs')">Jobs</button>
+      <button data-nav="test" onclick="show('test')">Skill Test</button>
+      <button data-nav="resume" onclick="show('resume')">Resume</button>
+      <button data-nav="training" onclick="show('training')">Training</button>
+      <button data-nav="dashboard" onclick="show('dashboard')">Dashboard</button>
+      <button data-nav="login" class="cta" onclick="show('login')">Login / Sign Up</button>
+    </nav>
+    <span id="userChip"></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="toast" role="status"></div>
+
+  <!-- HOME -->
+  <section class="view on" id="view-home">
+    <div class="hero">
+      <div class="hero-inner">
+        <span class="hero-badge"><i></i> Pakistan&rsquo;s verified-skills job platform</span>
+        <h1>Find a job. <span class="hl">Prove your skill.</span> Get hired with confidence.</h1>
+        <p class="lead">Anyone can write skills on a CV. On TalentBridge, candidates prove them through testing &mdash; so companies shortlist people whose skills are already checked.</p>
+        <form class="searchcard" onsubmit="homeSearch(event)">
+          <div class="searchrow">
+            <input id="homeQ" type="text" placeholder="Job title or keyword, e.g. marketing" aria-label="Job title or keyword">
+            <select id="homeCity" aria-label="City">
+              <option value="">All Cities</option><option>Karachi</option><option>Lahore</option>
+              <option>Islamabad</option><option>Quetta</option><option>Remote</option>
+            </select>
+            <button class="btn" type="submit">Search Jobs</button>
+          </div>
+        </form>
+        <div class="hero-tags"><span>Popular:</span>
+          <button type="button" onclick="quickSearch('marketing')">Marketing</button>
+          <button type="button" onclick="quickSearch('developer')">Developer</button>
+          <button type="button" onclick="quickSearch('designer')">Designer</button>
+          <button type="button" onclick="quickSearch('sales')">Sales</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b id="statJobs">8</b><span>Open jobs</span></div>
+          <div class="stat"><b id="statCompanies">5</b><span>Hiring companies</span></div>
+          <div class="stat"><b id="statCandidates">6</b><span>Verified candidates</span></div>
+        </div>
+        <p class="hero-note">Demo presentation &mdash; these are the real counts of the jobs and candidates shown in this demo.</p>
+      </div>
+    </div>
+
+    <div class="companies" aria-label="Companies in this demo">
+      <span class="lbl">Companies hiring</span>
+      <span class="company-chip"><span class="mini-avatar">K</span>Karachi Media House</span>
+      <span class="company-chip"><span class="mini-avatar">T</span>TechNova Solutions</span>
+      <span class="company-chip"><span class="mini-avatar">A</span>ABC Traders</span>
+      <span class="company-chip"><span class="mini-avatar">C</span>City Logistics</span>
+      <span class="company-chip"><span class="mini-avatar">D</span>DataWorks Pakistan</span>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <h2>How it works</h2>
+        <p>Three simple steps from profile to application &mdash; for candidates and companies alike.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="4" stroke="#1463c3" stroke-width="2"/><path d="M4 20c1.6-3.4 4.6-5 8-5s6.4 1.6 8 5" stroke="#1463c3" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <span class="num">Step 1</span><h3>Make your profile</h3>
+          <p class="muted small">Sign up, build your resume with our resume builder, or upload your existing CV for a quick check.</p>
+          <button class="btn plain" onclick="show('resume')">Build Resume</button>
+        </div>
+        <div class="step">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z" stroke="#0a9d76" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2.2 2.2L15.5 10" stroke="#0a9d76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <span class="num">Step 2</span><h3>Give a skill test</h3>
+          <p class="muted small">Answer a few questions in your field. Pass the test and your profile earns a Verified badge.</p>
+          <button class="btn plain" onclick="show('test')">Take Skill Test</button>
+        </div>
+        <div class="step">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5" stroke="#1463c3" stroke-width="2"/><path d="M9 7V5.5A2.5 2.5 0 0 1 11.5 3h1A2.5 2.5 0 0 1 15 5.5V7M3 13h18" stroke="#1463c3" stroke-width="2"/></svg></div>
+          <span class="num">Step 3</span><h3>Apply for jobs</h3>
+          <p class="muted small">Apply in one click. Companies see your verified score right alongside your application.</p>
+          <button class="btn plain" onclick="show('jobs')">See Jobs</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="trust">
+        <div class="trust-copy">
+          <h2>Why &ldquo;Verified&rdquo; actually means something</h2>
+          <p>A single online test is not enough &mdash; a candidate could take help. So on TalentBridge, the Verified badge is earned in three stages, not one.</p>
+          <button class="btn" onclick="show('test')">Try the Sample Test</button>
+        </div>
+        <div class="trust-list">
+          <div class="trust-item"><span class="n">1</span><div><h3>Skill test on the platform</h3><p>Timed questions, different for every candidate, one attempt.</p></div></div>
+          <div class="trust-item"><span class="n">2</span><div><h3>Company practical task</h3><p>The hiring company gives a small real task &mdash; a design, a sheet, a campaign plan.</p></div></div>
+          <div class="trust-item"><span class="n">3</span><div><h3>Short interview</h3><p>A brief conversation confirms the person and the work. Only then: Verified.</p></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <h2>Latest jobs</h2>
+        <p>Fresh openings from companies in this demo, across Pakistan and remote.</p>
+      </div>
+      <div id="homeJobs"></div>
+      <p style="margin-top:18px"><button class="btn" onclick="show('jobs')">View All Jobs</button></p>
+    </div>
+
+    <div class="section">
+      <div class="cta-banner">
+        <div>
+          <h2>Hiring? Post a job in minutes.</h2>
+          <p>Publish your opening from the company dashboard and shortlist candidates whose skills are already tested &mdash; no guesswork from CVs alone.</p>
+        </div>
+        <button class="btn" onclick="show('dashboard');dashTab('company')">Go to Company Dashboard</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOBS -->
+  <section class="view pad" id="view-jobs">
+    <h1>Jobs</h1>
+    <p class="muted" id="jobCount" style="margin:0"></p>
+    <div class="filters">
+      <input id="fQ" type="text" placeholder="Search title or company" oninput="renderJobs()" aria-label="Search title or company">
+      <select id="fCity" onchange="renderJobs()" aria-label="Filter by city"><option value="">All Cities</option><option>Karachi</option><option>Lahore</option><option>Islamabad</option><option>Quetta</option><option>Remote</option></select>
+      <select id="fCat" onchange="renderJobs()" aria-label="Filter by category"><option value="">All Categories</option><option>Marketing</option><option>IT / Software</option><option>Sales</option><option>Office</option><option>Design</option></select>
+      <select id="fType" onchange="renderJobs()" aria-label="Filter by type"><option value="">All Types</option><option>Full Time</option><option>Part Time</option><option>Remote</option><option>Internship</option></select>
+    </div>
+    <div id="jobList"></div>
+    <div id="jobDetail"></div>
+  </section>
+
+  <!-- SKILL TEST -->
+  <section class="view pad" id="view-test">
+    <h1>Skill Test</h1>
+    <p class="muted" style="max-width:680px">Sample test: <b>Digital Marketing Basics</b> &mdash; 5 questions. Score 3 or more to pass and earn the Verified badge on your candidate profile.</p>
+    <form id="testForm" onsubmit="submitTest(event)"></form>
+    <div class="result" id="testResult"></div>
+  </section>
+
+  <!-- RESUME -->
+  <section class="view pad" id="view-resume">
+    <h1>Resume Builder &amp; CV Check</h1>
+    <p class="muted" style="margin:0">Build a clean resume with live preview, or upload your CV for a sample analysis.</p>
+    <div class="tabs">
+      <button id="tabBuild" class="active" onclick="resumeTab('build')">Build Resume</button>
+      <button id="tabUpload" onclick="resumeTab('upload')">Upload CV</button>
+    </div>
+    <div id="resumeBuild">
+      <div class="cols">
+        <div class="card" style="margin:0">
+          <label for="rName">Full Name</label><input id="rName" placeholder="e.g. Ahmed Khan" oninput="renderResume()">
+          <label for="rEmail">Email</label><input id="rEmail" type="email" placeholder="name@email.com" oninput="renderResume()">
+          <label for="rPhone">Phone</label><input id="rPhone" placeholder="03xx-xxxxxxx" oninput="renderResume()">
+          <label for="rCity">City</label><input id="rCity" placeholder="e.g. Karachi" oninput="renderResume()">
+          <label for="rTitle">Job Title You Want</label><input id="rTitle" placeholder="e.g. Digital Marketing Executive" oninput="renderResume()">
+          <label for="rSkills">Skills (comma separated)</label><input id="rSkills" placeholder="Meta Ads, Canva, Excel" oninput="renderResume()">
+          <label for="rEdu">Education</label><input id="rEdu" placeholder="e.g. BS Computer Science" oninput="renderResume()">
+          <label for="rExp">Experience</label><textarea id="rExp" placeholder="Write your work experience in 2-3 lines" oninput="renderResume()"></textarea>
+          <p style="margin-top:18px"><button class="btn" onclick="downloadResume()">Download Resume (.txt)</button></p>
+        </div>
+        <div>
+          <p class="small muted" style="margin-top:0"><b>Live Preview</b></p>
+          <div class="preview" id="resumePreview"></div>
+        </div>
+      </div>
+    </div>
+    <div id="resumeUpload" style="display:none">
+      <div class="card">
+        <h3>Upload your CV</h3>
+        <p class="muted">Choose your CV file (PDF or Word). In this demo the file stays in your browser; the score below is a sample analysis.</p>
+        <input type="file" id="cvFile" accept=".pdf,.doc,.docx" onchange="cvChosen()" aria-label="Choose CV file">
+        <div id="cvResult"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section class="view pad" id="view-training">
+    <h1>Skill Training</h1>
+    <p class="muted" style="margin:0">Short courses to improve your skill before the test. <span id="courseCount"></span></p>
+    <div id="courseList" style="margin-top:10px"></div>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section class="view pad" id="view-dashboard">
+    <h1>Dashboard</h1>
+    <p class="muted" style="margin:0">One place for candidates to track applications, and companies to hire.</p>
+    <div class="tabs">
+      <button id="tabCand" class="active" onclick="dashTab('candidate')">Candidate</button>
+      <button id="tabComp" onclick="dashTab('company')">Company</button>
+    </div>
+
+    <div id="dashCandidate">
+      <div class="card">
+        <div class="rowflex">
+          <div class="avatar" id="candAvatar">G</div>
+          <div>
+            <h3 id="candName">Guest Candidate</h3>
+            <div class="muted small" id="candMeta">Karachi &middot; Looking for a job</div>
+            <div id="candBadge" style="margin-top:6px"><span class="badge warn">Skill not verified yet</span></div>
+          </div>
+        </div>
+        <p class="small" style="margin-bottom:0">Skill test score: <b id="candScore">Not taken</b> &nbsp;|&nbsp; <a href="#" onclick="show('test');return false">Take the test</a></p>
+      </div>
+      <div class="section" style="margin-top:30px"><div class="section-head"><h2>My Applications</h2></div>
+      <div id="myApps"><div class="card muted">No applications yet. Go to <a href="#" onclick="show('jobs');return false">Jobs</a> and apply.</div></div></div>
+      <div class="section" style="margin-top:30px"><div class="section-head"><h2>My Courses</h2></div>
+      <div id="myCourses"><div class="card muted">No course joined yet. See <a href="#" onclick="show('training');return false">Training</a>.</div></div></div>
+    </div>
+
+    <div id="dashCompany" style="display:none">
+      <div class="dash-stats">
+        <div class="dash-stat"><b id="compJobs">0</b><span>Jobs posted</span></div>
+        <div class="dash-stat"><b id="compApps">0</b><span>Applications received</span></div>
+        <div class="dash-stat"><b id="compShort">0</b><span>Candidates shortlisted</span></div>
+      </div>
+      <div class="section" style="margin-top:34px"><div class="section-head"><h2>Post a Job</h2><p>Your job appears instantly at the top of the Jobs page.</p></div>
+      <form class="card" style="margin:0" onsubmit="postJob(event)">
+        <div class="grid2">
+          <div><label for="pTitle">Job Title</label><input id="pTitle" required placeholder="e.g. Sales Executive"></div>
+          <div><label for="pCompany">Company Name</label><input id="pCompany" required placeholder="e.g. ABC Traders"></div>
+          <div><label for="pCity">City</label><select id="pCity"><option>Karachi</option><option>Lahore</option><option>Islamabad</option><option>Quetta</option><option>Remote</option></select></div>
+          <div><label for="pCat">Category</label><select id="pCat"><option>Marketing</option><option>IT / Software</option><option>Sales</option><option>Office</option><option>Design</option></select></div>
+          <div><label for="pType">Job Type</label><select id="pType"><option>Full Time</option><option>Part Time</option><option>Remote</option><option>Internship</option></select></div>
+          <div><label for="pSalary">Monthly Salary (PKR)</label><input id="pSalary" placeholder="e.g. 50000"></div>
+        </div>
+        <label for="pDesc">Job Description</label><textarea id="pDesc" placeholder="Write job duties and requirements"></textarea>
+        <p style="margin-top:18px"><button class="btn green" type="submit">Post Job</button></p>
+      </form></div>
+      <div class="section" style="margin-top:34px"><div class="section-head"><h2>Verified Candidates</h2><p>These candidates passed a skill test. Shortlist the ones you like.</p></div>
+      <div id="candList"></div></div>
+    </div>
+  </section>
+
+  <!-- LOGIN -->
+  <section class="view pad" id="view-login">
+    <div class="auth-card">
+      <h1 style="text-align:center">Welcome to TalentBridge</h1>
+      <p class="muted" style="text-align:center;margin:0">Login, or create a free account as a candidate or a company.</p>
+      <div style="text-align:center"><div class="tabs">
+        <button id="tabLogin" class="active" onclick="authTab('login')">Login</button>
+        <button id="tabSignup" onclick="authTab('signup')">Sign Up</button>
+      </div></div>
+      <form class="card" style="margin:0" onsubmit="doAuth(event)">
+        <div id="nameField" style="display:none"><label for="aName" style="margin-top:0">Full Name</label><input id="aName" placeholder="Your name"></div>
+        <label for="aEmail">Email</label><input id="aEmail" type="email" required placeholder="name@email.com">
+        <label for="aPass">Password</label><input id="aPass" type="password" required placeholder="Password">
+        <div id="roleField" style="display:none">
+          <label for="aRole">I am a</label>
+          <select id="aRole"><option>Candidate (looking for job)</option><option>Company (hiring)</option></select>
+        </div>
+        <p style="margin-top:20px"><button class="btn" type="submit" id="authBtn" style="width:100%">Login</button></p>
+        <p class="small muted" style="text-align:center;margin-bottom:0">Demo only: use any email and password. Nothing is saved on a server.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="view pad" id="view-about">
+    <h1>About Us</h1>
+    <div class="card" style="max-width:760px">
+      <p style="margin-top:0">TalentBridge Pakistan is a student group project. Our idea is simple: a CV can claim any skill, but a short test proves it.</p>
+      <p>Candidates build a resume, give a skill test, and earn a Verified badge through a three-stage process &mdash; platform test, company practical task, and a short interview. Companies post jobs and shortlist candidates whose skills are already checked.</p>
+      <p class="muted" style="margin-bottom:0">This page is a demo. The real website will use the same screens with a real database, real login, and real job posting.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="view pad" id="view-contact">
+    <h1>Contact</h1>
+    <div class="card" style="max-width:560px">
+      <p style="margin-top:0"><b>Email:</b> team@talentbridge.example<br><b>City:</b> Karachi, Pakistan</p>
+      <form onsubmit="event.preventDefault();toast('Message noted. In the real website this will go to our team email.');this.reset()">
+        <label for="cName">Your Name</label><input id="cName" required>
+        <label for="cEmail">Your Email</label><input id="cEmail" type="email" required>
+        <label for="cMsg">Message</label><textarea id="cMsg" required></textarea>
+        <p style="margin-top:18px"><button class="btn" type="submit">Send Message</button></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- PRIVACY -->
+  <section class="view pad" id="view-privacy">
+    <h1>Privacy Policy</h1>
+    <div class="card" style="max-width:760px">
+      <ul class="plain" style="margin:0">
+        <li>Your profile and CV are shown only to companies you apply to.</li>
+        <li>We never sell your personal data.</li>
+        <li>You can delete your account and data at any time.</li>
+        <li>In this demo, nothing leaves your browser and nothing is stored.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#" onclick="show('home');return false">
+          <span class="logo-mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 17c3.5-6 14.5-6 18 0" stroke="#5ee0ba" stroke-width="2.4" stroke-linecap="round"/><path d="M6 17v-3.2M12 17v-4.6M18 17v-3.2" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M3 20.5h18" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+          <span><span class="logo-name">Talent<span>Bridge</span> Pakistan</span><br><span class="logo-sub">Verified Skills &middot; Real Jobs</span></span>
+        </a>
+        <p>Connecting Pakistan&rsquo;s talent with companies through verified skills &mdash; not just claims on a CV.</p>
+      </div>
+      <div><h4>Candidates</h4><div class="flinks">
+        <button onclick="show('jobs')">Browse Jobs</button>
+        <button onclick="show('test')">Skill Test</button>
+        <button onclick="show('resume')">Resume Builder</button>
+        <button onclick="show('training')">Training Courses</button>
+      </div></div>
+      <div><h4>Companies</h4><div class="flinks">
+        <button onclick="show('dashboard');dashTab('company')">Post a Job</button>
+        <button onclick="show('dashboard');dashTab('company')">Verified Candidates</button>
+        <button onclick="show('dashboard')">Company Dashboard</button>
+      </div></div>
+      <div><h4>Company</h4><div class="flinks">
+        <button onclick="show('about')">About Us</button>
+        <button onclick="show('contact')">Contact</button>
+        <button onclick="show('privacy')">Privacy Policy</button>
+      </div></div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 TalentBridge Pakistan &mdash; student project demo.</span>
+      <span>Sample jobs and candidates are shown for presentation only.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+var jobs = [
+  {id:1,title:"Digital Marketing Executive",company:"Karachi Media House",city:"Karachi",cat:"Marketing",type:"Full Time",salary:55000,desc:"Run Facebook and Instagram ads, make weekly reports, and reply to customer messages. Meta Ads experience is a plus.",req:"Meta Ads, Canva, basic English"},
+  {id:2,title:"Junior Web Developer",company:"TechNova Solutions",city:"Remote",cat:"IT / Software",type:"Remote",salary:70000,desc:"Build simple websites with HTML, CSS and JavaScript. Work from home, daily online meeting with the team.",req:"HTML, CSS, JavaScript"},
+  {id:3,title:"Sales Executive",company:"ABC Traders",city:"Lahore",cat:"Sales",type:"Full Time",salary:45000,desc:"Visit shops in Lahore, take orders, and maintain daily sales record. Bike and driving licence required.",req:"Communication, MS Excel"},
+  {id:4,title:"Office Assistant",company:"City Logistics",city:"Karachi",cat:"Office",type:"Full Time",salary:40000,desc:"Data entry, filing, and answering phone calls. Computer typing speed should be good.",req:"MS Word, MS Excel, typing"},
+  {id:5,title:"Graphic Designer",company:"Karachi Media House",city:"Karachi",cat:"Design",type:"Part Time",salary:35000,desc:"Design social media posts and banners. Part time, 4 hours daily, evening shift.",req:"Canva, Photoshop"},
+  {id:6,title:"Social Media Intern",company:"TechNova Solutions",city:"Islamabad",cat:"Marketing",type:"Internship",salary:25000,desc:"Help the marketing team with posts and reels. Fresh students can apply. Certificate after 3 months.",req:"Social media, Canva"},
+  {id:7,title:"Customer Support Officer",company:"City Logistics",city:"Quetta",cat:"Office",type:"Full Time",salary:42000,desc:"Answer customer calls and WhatsApp messages, solve delivery problems, and update records.",req:"Urdu and English speaking, computer basics"},
+  {id:8,title:"Python Developer (Junior)",company:"DataWorks Pakistan",city:"Lahore",cat:"IT / Software",type:"Full Time",salary:80000,desc:"Write Python scripts for data work and help senior developers. Fresh graduates with good Python can apply.",req:"Python, SQL basics"}
+];
+var candidates = [
+  {name:"Ahmed Khan",city:"Karachi",skill:"Digital Marketing",score:92,short:false},
+  {name:"Fatima Noor",city:"Lahore",skill:"Web Development",score:88,short:false},
+  {name:"Ali Raza",city:"Karachi",skill:"Graphic Design",score:85,short:false},
+  {name:"Hira Shahid",city:"Islamabad",skill:"Digital Marketing",score:81,short:false},
+  {name:"Usman Tariq",city:"Quetta",skill:"Python",score:79,short:false},
+  {name:"Ayesha Malik",city:"Karachi",skill:"Office / Excel",score:76,short:false}
+];
+var courses = [
+  {title:"Digital Marketing Basics",level:"Beginner",weeks:"2 weeks",desc:"Facebook ads, page setup, and how to read ad results.",joined:false},
+  {title:"HTML and CSS for Beginners",level:"Beginner",weeks:"3 weeks",desc:"Make your first website pages with HTML and CSS.",joined:false},
+  {title:"MS Excel for Office Jobs",level:"Beginner",weeks:"1 week",desc:"Tables, formulas, and daily office reports in Excel.",joined:false},
+  {title:"English for Interviews",level:"All levels",weeks:"2 weeks",desc:"Common interview questions and how to answer them simply.",joined:false}
+];
+var questions = [
+  {q:"1. In Facebook Ads, what does CPC mean?",opts:["Cost Per Click","Clicks Per Campaign","Cost Per Customer"],ans:0},
+  {q:"2. Which tool is used to design social media posts easily?",opts:["MS Word","Canva","Notepad"],ans:1},
+  {q:"3. What is the main job of a landing page?",opts:["To show company history","To collect visitor action like sign up or buy","To list office address"],ans:1},
+  {q:"4. CTR means:",opts:["Click Through Rate","Cost Total Reach","Customer Type Report"],ans:0},
+  {q:"5. Before running ads for a client, you should first:",opts:["Spend full budget on day one","Understand the target audience","Copy a competitor ad exactly"],ans:1}
+];
+var applied = {};
+var myScore = null;
+var authMode = "login";
+
+function el(id){return document.getElementById(id)}
+function money(n){return n ? "PKR " + Number(n).toLocaleString("en-PK") : "Salary not given"}
+function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function initials(name){return name.split(" ").map(function(w){return w[0]}).join("").slice(0,2).toUpperCase()}
+
+function toast(msg){
+  var t = el("toast"); t.textContent = msg; t.classList.add("on");
+  window.scrollTo(0,0);
+  setTimeout(function(){t.classList.remove("on")}, 4500);
+}
+
+function show(view){
+  var views = document.querySelectorAll(".view");
+  for(var i=0;i<views.length;i++) views[i].classList.remove("on");
+  el("view-"+view).classList.add("on");
+  var navs = document.querySelectorAll("nav.main button");
+  for(var j=0;j<navs.length;j++) navs[j].classList.toggle("active", navs[j].getAttribute("data-nav")===view);
+  el("mainNav").classList.remove("open");
+  window.scrollTo(0,0);
+}
+
+function jobCard(j, withBtn){
+  var appliedTag = applied[j.id] ? ' <span class="badge verified">&#10003; Applied</span>' : "";
+  return '<div class="job-card"><div class="job"><div class="job-main">' +
+    '<div class="job-avatar">' + esc(initials(j.company)) + "</div><div>" +
+    "<h3>" + esc(j.title) + appliedTag + "</h3>" +
+    '<div class="meta-line">' + esc(j.company) + " &middot; " + esc(j.city) + "</div>" +
+    '<div style="margin-top:7px"><span class="badge">' + esc(j.cat) + '</span><span class="badge">' + esc(j.type) + '</span><span class="badge">' + esc(j.city) + "</span></div>" +
+    '</div></div><div class="job-side"><div class="salary">' + money(j.salary) + (j.salary ? "<small>per month</small>" : "") + "</div>" +
+    (withBtn ? '<button class="btn plain" style="margin-top:10px" onclick="jobDetail(' + j.id + ')">View Details</button>' : "") +
+    "</div></div></div>";
+}
+
+function updateStats(){
+  var companies = {};
+  jobs.forEach(function(j){companies[j.company]=true});
+  el("statJobs").textContent = jobs.length;
+  el("statCompanies").textContent = Object.keys(companies).length;
+  el("statCandidates").textContent = candidates.length;
+  el("compJobs").textContent = jobs.length;
+  el("compApps").textContent = Object.keys(applied).length;
+  el("compShort").textContent = candidates.filter(function(c){return c.short}).length;
+}
+
+function renderHome(){
+  el("homeJobs").innerHTML = jobs.slice(0,3).map(function(j){return jobCard(j,true)}).join("");
+  updateStats();
+}
+
+function homeSearch(e){
+  e.preventDefault();
+  el("fQ").value = el("homeQ").value;
+  el("fCity").value = el("homeCity").value;
+  show("jobs"); renderJobs();
+}
+function quickSearch(q){
+  el("homeQ").value = q; el("fQ").value = q; el("fCity").value = "";
+  show("jobs"); renderJobs();
+}
+
+function renderJobs(){
+  var q = el("fQ").value.toLowerCase(), city = el("fCity").value,
+      cat = el("fCat").value, type = el("fType").value;
+  var list = jobs.filter(function(j){
+    return (!q || (j.title+" "+j.company).toLowerCase().indexOf(q) > -1) &&
+           (!city || j.city===city) && (!cat || j.cat===cat) && (!type || j.type===type);
+  });
+  el("jobCount").textContent = "Showing " + list.length + " of " + jobs.length + " jobs.";
+  el("jobList").innerHTML = list.length ? list.map(function(j){return jobCard(j,true)}).join("")
+    : '<div class="card muted">No job found with these filters. Try clearing the search.</div>';
+}
+
+function jobDetail(id){
+  show("jobs");
+  var j = null;
+  jobs.forEach(function(x){if(x.id===id) j=x});
+  if(!j) return;
+  el("jobDetail").innerHTML =
+    '<div class="card" style="border-top:4px solid var(--blue)"><div class="job-main"><div class="job-avatar">' + esc(initials(j.company)) + "</div><div><h3 style='font-size:20px'>" + esc(j.title) + "</h3>" +
+    '<p class="meta-line" style="margin:2px 0">' + esc(j.company) + " &middot; " + esc(j.city) + " &middot; " + esc(j.type) + "</p></div></div>" +
+    "<p style='margin-top:16px'><b>Salary:</b> " + money(j.salary) + (j.salary ? " / month" : "") + "</p>" +
+    "<p><b>Job description:</b><br>" + esc(j.desc) + "</p>" +
+    "<p><b>Required skills:</b> " + esc(j.req) + "</p>" +
+    (applied[j.id]
+      ? '<button class="btn" disabled>Already Applied</button>'
+      : '<button class="btn green" onclick="applyJob(' + j.id + ')">Apply Now</button>') +
+    ' <button class="btn plain" onclick="el(\'jobDetail\').innerHTML=\'\'">Close</button></div>';
+  el("jobDetail").scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+function applyJob(id){
+  applied[id] = true;
+  renderJobs(); renderHome(); jobDetail(id); renderApps(); updateStats();
+  toast("Application submitted. See it in Dashboard > Candidate > My Applications.");
+}
+
+function renderApps(){
+  var ids = Object.keys(applied);
+  if(!ids.length) return;
+  el("myApps").innerHTML = ids.map(function(id){
+    var j = jobs.filter(function(x){return x.id==id})[0];
+    return '<div class="job-card"><div class="job"><div class="job-main"><div class="job-avatar">' + esc(initials(j.company)) + '</div><div><h3>' + esc(j.title) + '</h3>' +
+      '<div class="meta-line">' + esc(j.company) + " &middot; " + esc(j.city) + '</div></div></div>' +
+      '<span class="badge warn">Status: Under Review</span></div></div>';
+  }).join("");
+}
+
+/* Skill test */
+function renderTest(){
+  var html = questions.map(function(item, qi){
+    var opts = item.opts.map(function(o, oi){
+      return '<label><input type="radio" name="q'+qi+'" value="'+oi+'"> ' + esc(o) + "</label>";
+    }).join("");
+    return '<div class="q"><p>' + esc(item.q) + "</p>" + opts + "</div>";
+  }).join("");
+  html += '<button class="btn green" type="submit" style="margin-top:6px">Submit Test</button>';
+  el("testForm").innerHTML = html;
+}
+
+function submitTest(e){
+  e.preventDefault();
+  var score = 0, answered = 0;
+  questions.forEach(function(item, qi){
+    var sel = document.querySelector('input[name="q'+qi+'"]:checked');
+    if(sel){ answered++; if(Number(sel.value)===item.ans) score++; }
+  });
+  if(answered < questions.length){ toast("Please answer all " + questions.length + " questions first."); return; }
+  var pct = Math.round(score / questions.length * 100);
+  myScore = pct;
+  var pass = score >= 3;
+  var r = el("testResult");
+  r.classList.add("on");
+  r.innerHTML = "<h3>Your score: " + score + " / " + questions.length + " (" + pct + "%)</h3>" +
+    (pass
+      ? '<p><span class="badge verified">&#10003; Verified &mdash; Digital Marketing</span></p><p class="small">Congratulations, you passed. The Verified badge is now on your candidate dashboard, and companies will see this score with your applications.</p>'
+      : '<p><span class="badge warn">Not passed yet</span></p><p class="small">You need 3 or more correct answers. Join the Digital Marketing Basics course in Training and try again.</p>') +
+    '<button class="btn plain" onclick="show(\'dashboard\');dashTab(\'candidate\')">See My Dashboard</button>';
+  el("candScore").textContent = pct + "% (" + score + "/" + questions.length + ")";
+  el("candBadge").innerHTML = pass
+    ? '<span class="badge verified">&#10003; Verified &mdash; Digital Marketing ' + pct + "%</span>"
+    : '<span class="badge warn">Skill not verified yet</span>';
+  renderResume();
+  r.scrollIntoView({behavior:"smooth"});
+}
+
+/* Resume */
+function resumeTab(which){
+  el("resumeBuild").style.display = which==="build" ? "" : "none";
+  el("resumeUpload").style.display = which==="upload" ? "" : "none";
+  el("tabBuild").classList.toggle("active", which==="build");
+  el("tabUpload").classList.toggle("active", which==="upload");
+}
+function renderResume(){
+  var name = el("rName").value || "Your Name";
+  var title = el("rTitle").value || "Job Title";
+  var contact = [el("rEmail").value, el("rPhone").value, el("rCity").value].filter(Boolean).join(" | ") || "email | phone | city";
+  var skills = (el("rSkills").value || "Your skills").split(",").map(function(s){
+    return '<span class="badge">' + esc(s.trim()) + "</span>";
+  }).join("");
+  el("resumePreview").innerHTML =
+    "<h3>" + esc(name) + "</h3><div class='muted' style='font-weight:600'>" + esc(title) + "</div><div class='small muted'>" + esc(contact) + "</div><hr>" +
+    "<p><b>Skills</b><br>" + skills + "</p>" +
+    "<p><b>Education</b><br>" + esc(el("rEdu").value || "Your education") + "</p>" +
+    "<p><b>Experience</b><br>" + esc(el("rExp").value || "Your experience") + "</p>" +
+    (myScore !== null && myScore >= 60 ? '<p><span class="badge verified">&#10003; Verified Skill Score: ' + myScore + "%</span></p>" : "");
+}
+function downloadResume(){
+  var text = (el("rName").value||"Your Name") + "\n" + (el("rTitle").value||"") + "\n" +
+    [el("rEmail").value, el("rPhone").value, el("rCity").value].filter(Boolean).join(" | ") +
+    "\n\nSkills: " + el("rSkills").value + "\nEducation: " + el("rEdu").value +
+    "\nExperience: " + el("rExp").value + "\n";
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], {type:"text/plain"}));
+  a.download = "my-resume.txt"; a.click();
+  URL.revokeObjectURL(a.href);
+  toast("Resume downloaded.");
+}
+function cvChosen(){
+  var f = el("cvFile").files[0];
+  if(!f) return;
+  el("cvResult").innerHTML =
+    '<div class="result on" style="margin-top:16px"><h3>CV Analysis (sample)</h3>' +
+    '<p class="small">File: <b>' + esc(f.name) + "</b></p>" +
+    "<p class='small' style='margin-bottom:2px'>Overall CV Score: <b>72 / 100</b></p>" +
+    '<div class="bar"><i style="width:72%"></i></div>' +
+    "<p class='small' style='margin-bottom:2px'>Skills Section: <b>80 / 100</b></p>" +
+    '<div class="bar"><i style="width:80%"></i></div>' +
+    "<p class='small' style='margin-bottom:2px'>Experience Detail: <b>60 / 100</b></p>" +
+    '<div class="bar"><i style="width:60%"></i></div>' +
+    '<p class="small"><b>Suggestion:</b> Add numbers to your experience (for example: "ran ads, got 200 customer messages"). Then give the skill test to get a Verified badge.</p>' +
+    '<button class="btn plain" onclick="show(\'test\')">Take Skill Test</button></div>';
+}
+
+/* Training */
+function renderCourses(){
+  el("courseCount").textContent = courses.length + " courses available.";
+  el("courseList").innerHTML = courses.map(function(c,i){
+    return '<div class="job-card"><div class="job"><div><h3>' + esc(c.title) + "</h3>" +
+      '<div class="muted small">' + esc(c.desc) + "</div>" +
+      '<div style="margin-top:8px"><span class="badge">' + esc(c.level) + '</span><span class="badge">' + esc(c.weeks) + "</span></div></div>" +
+      (c.joined ? '<button class="btn" disabled>Joined</button>'
+                : '<button class="btn plain" onclick="joinCourse(' + i + ')">Join Course</button>') +
+      "</div></div>";
+  }).join("");
+  var mine = courses.filter(function(c){return c.joined});
+  if(mine.length){
+    el("myCourses").innerHTML = mine.map(function(c){
+      return '<div class="card"><h3>' + esc(c.title) + '</h3><span class="badge">' + esc(c.weeks) + '</span> <span class="badge warn">In Progress</span></div>';
+    }).join("");
+  }
+}
+function joinCourse(i){
+  courses[i].joined = true; renderCourses();
+  toast("Joined: " + courses[i].title + ". See it in your candidate dashboard.");
+}
+
+/* Dashboard */
+function dashTab(which){
+  el("dashCandidate").style.display = which==="candidate" ? "" : "none";
+  el("dashCompany").style.display = which==="company" ? "" : "none";
+  el("tabCand").classList.toggle("active", which==="candidate");
+  el("tabComp").classList.toggle("active", which==="company");
+}
+function renderCandidates(){
+  el("candList").innerHTML = candidates.map(function(c,i){
+    return '<div class="job-card"><div class="cand"><div class="rowflex">' +
+      '<div class="avatar">' + esc(initials(c.name)) + "</div><div><h3>" + esc(c.name) +
+      ' <span class="badge verified">&#10003; Verified</span></h3>' +
+      '<div class="muted small">' + esc(c.city) + " &middot; " + esc(c.skill) + "</div></div></div>" +
+      '<div style="display:flex;gap:12px;align-items:center"><div class="score-pill"><b>' + c.score + '%</b><span>Test score</span></div>' +
+      (c.short ? '<button class="btn green" onclick="shortlist(' + i + ')">Shortlisted &#10003;</button>'
+               : '<button class="btn plain" onclick="shortlist(' + i + ')">Shortlist</button>') +
+      "</div></div></div>";
+  }).join("");
+  updateStats();
+}
+function shortlist(i){
+  candidates[i].short = !candidates[i].short;
+  renderCandidates();
+  if(candidates[i].short) toast(candidates[i].name + " shortlisted.");
+}
+function postJob(e){
+  e.preventDefault();
+  var salary = parseInt(el("pSalary").value.replace(/[^0-9]/g,""), 10) || 0;
+  jobs.unshift({
+    id: Date.now(), title: el("pTitle").value, company: el("pCompany").value,
+    city: el("pCity").value, cat: el("pCat").value, type: el("pType").value,
+    salary: salary, desc: el("pDesc").value || "Details will be shared in interview.",
+    req: "See description"
+  });
+  e.target.reset();
+  renderJobs(); renderHome(); updateStats();
+  toast("Job posted. It is now live at the top of the Jobs page.");
+  show("jobs");
+}
+
+/* Auth */
+function authTab(mode){
+  authMode = mode;
+  el("nameField").style.display = mode==="signup" ? "" : "none";
+  el("roleField").style.display = mode==="signup" ? "" : "none";
+  el("tabLogin").classList.toggle("active", mode==="login");
+  el("tabSignup").classList.toggle("active", mode==="signup");
+  el("authBtn").textContent = mode==="login" ? "Login" : "Create Account";
+}
+function doAuth(e){
+  e.preventDefault();
+  var name = el("aName").value.trim();
+  if(authMode==="signup" && !name){ toast("Please write your full name."); return; }
+  if(!name) name = el("aEmail").value.split("@")[0];
+  el("userChip").textContent = "Hi, " + name;
+  el("candName").textContent = name;
+  el("candAvatar").textContent = name.charAt(0).toUpperCase();
+  if(!el("rName").value){ el("rName").value = name; renderResume(); }
+  var isCompany = authMode==="signup" && el("aRole").value.indexOf("Company")===0;
+  show("dashboard"); dashTab(isCompany ? "company" : "candidate");
+  toast(authMode==="login" ? "Welcome back, " + name + "." : "Account created. Welcome, " + name + ".");
+}
+
+/* Init */
+renderHome(); renderJobs(); renderTest(); renderResume(); renderCourses(); renderCandidates();
+</script>
+</body>
+</html>
